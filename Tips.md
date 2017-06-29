@@ -26,7 +26,6 @@ nodejs.install
 * [**Power Tools** - Many things plus parallels stack](https://marketplace.visualstudio.com/items?itemName=VisualStudioProductTeam.ProductivityPowerTools)
 * [**Build Vision** - Improve and measure the build stuff, aggregate the build errors](https://marketplace.visualstudio.com/items?itemName=AlekseyNagovitsyn.BuildVision)
 * [**VSColorOutput** - Colorize your output windows](https://marketplace.visualstudio.com/items?itemName=MikeWard-AnnArbor.VSColorOutput)
-* []()
 
 # iTunes
 * Move devices backup's folder :
