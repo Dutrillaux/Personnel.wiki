@@ -19,6 +19,9 @@ visualstudiocode
 nodejs.install
 -y
 
+# Tools
+* [**Cmder** - Advanced command line editor](http://cmder.net/)
+
 # Visual studio plugins (https://marketplace.visualstudio.com/)
 * [**Power Tools** - Many things plus parallels stack](https://marketplace.visualstudio.com/items?itemName=VisualStudioProductTeam.ProductivityPowerTools)
 * [**Build Vision** - Improve and measure the build stuff, aggregate the build errors](https://marketplace.visualstudio.com/items?itemName=AlekseyNagovitsyn.BuildVision)
